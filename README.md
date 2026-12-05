@@ -30,3 +30,12 @@ Configuration flags (such as demo mode, trial mode, or custom runtime keys) are 
 ```bash
 flutter pub get
 flutter run
+
+
+
+Copyright (c) 2026 George Capitan (Independent Programmer). All rights reserved.
+
+1. Ownership & Intellectual Property: StockPilot, including its source code, database schema, architecture, interface design, and documentation, is the intellectual property of George Capitan, independent programmer.
+2. Permitted Use: This software and repository are provided solely for authorised evaluation and portfolio review under these terms and conditions.
+3. Prohibited Use: Any unauthorised use, reproduction, distribution, modification, resale, or commercial deployment outside these terms and conditions is strictly prohibited under applicable copyright and intellectual property laws.
+4. Warranty: StockPilot is provided "as-is" without warranty of any kind.
